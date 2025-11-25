@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>FocusFlow — приложение для продуктивности</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">FocusFlow</div>
+
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav__link">Главная</a>
+        <a href="#features" class="nav__link">Возможности</a>
+        <a href="#scenarios" class="nav__link">Сценарии</a>
+        <a href="#pricing" class="nav__link">Тарифы</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Приложение для фокуса</p>
+        <h1 class="hero__title">Управляйте задачами без лишнего шума</h1>
+        <p class="hero__subtitle">
+          FocusFlow помогает планировать день, отслеживать прогресс и не отвлекаться
+          от действительно важных задач.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Получить демо-доступ</a>
+          <a href="#features" class="btn btn--ghost">Посмотреть возможности</a>
+        </div>
+
+        <p class="hero__note">Первые 14 дней — бесплатно, без привязки карты.</p>
+      </div>
+
+      <div class="hero__side">
+        <div class="hero__stat hero__stat--top">
+          <span class="hero__stat-number">4.8</span>
+          <span class="hero__stat-label">оценка в сторе</span>
+        </div>
+        <div class="hero__stat hero__stat--middle">
+          <span class="hero__stat-number">12K+</span>
+          <span class="hero__stat-label">активных пользователей</span>
+        </div>
+        <div class="hero__stat hero__stat--bottom">
+          <span class="hero__stat-number">+35%</span>
+          <span class="hero__stat-label">рост продуктивности</span>
+        </div>
+
+        <div class="hero__mockup">
+          <div class="mockup__top">
+            <span class="mockup__dot"></span>
+            <span class="mockup__dot"></span>
+            <span class="mockup__dot"></span>
+          </div>
+          <div class="mockup__body">
+            <div class="mockup__row mockup__row--header">
+              <span>Сегодня</span>
+              <span class="mockup__badge">5 задач</span>
+            </div>
+            <div class="mockup__row">
+              <span>Написать текст для лендинга</span>
+              <span class="mockup__tag mockup__tag--green">В процессе</span>
+            </div>
+            <div class="mockup__row">
+              <span>Ответить клиентам</span>
+              <span class="mockup__tag mockup__tag--yellow">Важно</span>
+            </div>
+            <div class="mockup__row">
+              <span>Спорт, 30 минут</span>
+              <span class="mockup__tag">Личное</span>
+            </div>
+            <div class="mockup__row mockup__row--footer">
+              <span>Фокус-сессия 25 мин</span>
+              <span>▶</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ВОЗМОЖНОСТИ -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section__title">Что умеет FocusFlow</h2>
+      <p class="section__subtitle">
+        Всё, что нужно для планирования дня, и ничего лишнего.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Умный список задач</h3>
+          <p class="card__text">
+            Группируйте задачи по проектам, приоритету и контексту. Быстрый поиск, чек-листы и теги.
+          </p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Фокус-сессии</h3>
+          <p class="card__text">
+            Встроенный таймер по технике Pomodoro с напоминаниями и статистикой по сфокусированному времени.
+          </p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Статистика и цели</h3>
+          <p class="card__text">
+            Еженедельные отчёты, визуализация прогресса и напоминания о долгосрочных целях.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- СЦЕНАРИИ ИСПОЛЬЗОВАНИЯ (ТАБЫ) -->
+  <section class="section section--dark" id="scenarios">
+    <div class="container">
+      <h2 class="section__title section__title--light">Сценарии использования</h2>
+      <p class="section__subtitle section__subtitle--light">
+        Выберите, как вы работаете — FocusFlow подстроится под ваш формат.
+      </p>
+
+      <div class="tabs">
+        <div class="tabs__controls" id="scenario-tabs">
+          <button class="tabs__btn tabs__btn--active" data-tab="freelancer">Фрилансер</button>
+          <button class="tabs__btn" data-tab="student">Студент</button>
+          <button class="tabs__btn" data-tab="team">Команда</button>
+        </div>
+
+        <div class="tabs__body">
+          <div class="tabs__pane tabs__pane--active" data-tab-content="freelancer">
+            <h3>Управляйте проектами клиентов в одном месте</h3>
+            <ul>
+              <li>Разделяйте задачи по проектам и статусам.</li>
+              <li>Отмечайте, что уже отправлено на согласование.</li>
+              <li>Планируйте день так, чтобы успевать без переработок.</li>
+            </ul>
+          </div>
+
+          <div class="tabs__pane" data-tab-content="student">
+            <h3>Учёба без дедлайнов в последний момент</h3>
+            <ul>
+              <li>Делите крупные задания на небольшие шаги.</li>
+              <li>Настраивайте напоминания перед сдачей работ.</li>
+              <li>Поддерживайте баланс между учёбой и отдыхом.</li>
+            </ul>
+          </div>
+
+          <div class="tabs__pane" data-tab-content="team">
+            <h3>Совместная работа в маленькой команде</h3>
+            <ul>
+              <li>Раскидывайте задачи по участникам.</li>
+              <li>Видите статус задач в режиме реального времени.</li>
+              <li>Планируйте спринты и встречи прямо в приложении.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ТАРИФЫ -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <h2 class="section__title">Тарифы</h2>
+      <p class="section__subtitle">
+        Попробуйте бесплатно, а потом выберите комфортный тариф.
+      </p>
+
+      <div class="billing-toggle" id="billing-toggle">
+        <span class="billing-toggle__label billing-toggle__label--active" data-billing="monthly">
+          Помесячно
+        </span>
+        <div class="billing-toggle__switch">
+          <div class="billing-toggle__thumb"></div>
+        </div>
+        <span class="billing-toggle__label" data-billing="yearly">
+          Годом <span class="billing-toggle__badge">−20%</span>
+        </span>
+      </div>
+
+      <div class="pricing">
+        <article class="plan">
+          <h3 class="plan__name">Starter</h3>
+          <p class="plan__desc">Для личных задач и небольших проектов.</p>
+          <div class="plan__price">
+            <span class="plan__value" data-monthly="0" data-yearly="0">0</span>
+            <span class="plan__currency">₽</span>
+            <span class="plan__period">/ мес</span>
+          </div>
+          <ul class="plan__list">
+            <li>До 3 проектов.</li>
+            <li>Фокус-сессии и напоминания.</li>
+            <li>Статистика за последние 30 дней.</li>
+          </ul>
+          <button class="btn btn--ghost">Начать бесплатно</button>
+        </article>
+
+        <article class="plan plan--highlight">
+          <div class="plan__label">Рекомендуем</div>
+          <h3 class="plan__name">Pro</h3>
+          <p class="plan__desc">Для фрилансеров и экспертов.</p>
+          <div class="plan__price">
+            <span class="plan__value" data-monthly="490" data-yearly="390">490</span>
+            <span class="plan__currency">₽</span>
+            <span class="plan__period">/ мес</span>
+          </div>
+          <ul class="plan__list">
+            <li>Неограниченное число проектов.</li>
+            <li>Подробная статистика по неделям и месяцам.</li>
+            <li>Экспорт задач и интеграции (Google Calendar и др.).</li>
+          </ul>
+          <button class="btn btn--primary">Оформить Pro</button>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__name">Team</h3>
+          <p class="plan__desc">Для небольших команд до 10 человек.</p>
+          <div class="plan__price">
+            <span class="plan__value" data-monthly="990" data-yearly="790">990</span>
+            <span class="plan__currency">₽</span>
+            <span class="plan__period">/ мес</span>
+          </div>
+          <ul class="plan__list">
+            <li>Совместные доски проектов.</li>
+            <li>Роли и права доступа.</li>
+            <li>Приоритетная поддержка.</li>
+          </ul>
+          <button class="btn btn--ghost">Запросить демо</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--gray" id="faq">
+    <div class="container">
+      <h2 class="section__title">Ответы на частые вопросы</h2>
+
+      <div class="accordion" id="faq-accordion">
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Приложение действительно бесплатно первые 14 дней?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            Да. Вы можете полноценно пользоваться приложением в течение пробного периода,
+            а затем выбрать тариф или отменить подписку.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            На каких устройствах работает FocusFlow?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            В демо-версии это просто лендинг 😊 Но в реальном проекте можно сделать
+            веб-версию и приложения под iOS/Android.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Подходит ли сервис для командной работы?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            Да, в тарифах Pro и Team можно создавать общие проекты, назначать задачи
+            участникам и следить за статусом.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Смогу ли я перенести задачи из другого сервиса?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            В интерфейсе есть импорт из CSV. В реальном приложении можно добавить
+            интеграции с вашими текущими инструментами.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section__title">Оставить заявку на демо</h2>
+      <p class="section__subtitle">
+        Напишите, как вы планируете использовать FocusFlow — и получите письмо с ссылкой на демо-доступ.
+      </p>
+
+      <div class="contact">
+        <form class="contact__form" id="contact-form">
+          <label class="contact__field">
+            Имя
+            <input type="text" name="name" placeholder="Как к вам обращаться?" required>
+          </label>
+          <label class="contact__field">
+            Email
+            <input type="email" name="email" placeholder="name@mail.ru" required>
+          </label>
+          <label class="contact__field">
+            Как вы планируете использовать FocusFlow?
+            <select name="usage">
+              <option value="personal">Личные задачи</option>
+              <option value="freelance">Фриланс/свои проекты</option>
+              <option value="team">Команда/малый бизнес</option>
+            </select>
+          </label>
+          <label class="contact__field">
+            Коротко о задачах
+            <textarea name="message" rows="3" placeholder="Например: планирование проектов, учёба, контроль дедлайнов"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="contact__note">
+            Форма демонстрационная. В реальном проекте можно подключить отправку на почту или в CRM.
+          </p>
+        </form>
+
+        <div class="contact__info">
+          <h3>Контакты</h3>
+          <p>Формат: online-сервис, поддержка по будням.</p>
+          <p>Telegram: <strong>@yourfocusflow</strong></p>
+          <p>Email: <strong>support@focusflow.app</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© FocusFlow, 2025</span>
+      <a href="#hero" class="footer__link">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
